@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+
+[build.environment]
+  # Pin Node to the current LTS; Next 15 + React 19 require Node 18.17+.
+  NODE_VERSION = "20"
+
+# The official Netlify Next.js Runtime. Handles App Router, server components,
+# streaming, and image optimization. Publish dir is auto-detected — do not set
+# it manually.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

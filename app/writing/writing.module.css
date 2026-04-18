@@ -1,0 +1,118 @@
+.page {
+  min-height: 100dvh;
+  background: var(--color-paper-deep);
+}
+
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-section) var(--space-page);
+}
+
+.header {
+  display: grid;
+  gap: 0.6rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 3px double var(--color-ink);
+}
+
+.kicker {
+  font-size: var(--text-meta);
+  font-weight: 600;
+  letter-spacing: var(--tracking-kicker);
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.heading {
+  font-size: var(--text-hero);
+  color: var(--color-ink);
+  font-style: italic;
+}
+
+.lede {
+  font-family: var(--font-serif);
+  font-size: var(--text-lede);
+  line-height: 1.5;
+  color: var(--color-ink-soft);
+  max-width: 46rem;
+  margin-top: 1rem;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 2.5rem 0 0;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 3rem;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--color-rule);
+  align-items: start;
+}
+
+.itemMeta {
+  display: grid;
+  gap: 0.4rem;
+  padding-top: 0.4rem;
+}
+
+.metaDate,
+.metaKind,
+.metaRead {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.metaKind {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.itemBody h2 {
+  font-size: clamp(1.2rem, 1rem + 0.7vw, 1.7rem);
+  color: var(--color-ink);
+}
+
+.itemBody p {
+  margin-top: 0.75rem;
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+  max-width: 42rem;
+}
+
+.itemFoot {
+  margin-top: 1rem;
+}
+
+.back {
+  display: inline-block;
+  margin-top: var(--space-section);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--color-ink);
+}
+
+@media (max-width: 720px) {
+  .item {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+
+  .itemMeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: 0;
+  }
+}
